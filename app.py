@@ -89,4 +89,4 @@ if __name__ == '__main__':
     print("To run this locally, first download your 'best.pt' file from /content/runs/detect/train/weights/best.pt")
     print("Then, ensure it's in the same directory as app.py, or update the path in app.py.")
     print("Access the application at http://127.0.0.1:5000")
-    app.run(debug=True)
+    app.run(host="0.0.0.0", port=10000, debug=False)
